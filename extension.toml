@@ -4,6 +4,5 @@ version = "0.0.1"
 schema_version = 1
 authors = ["fajriyan <fajriyan20@gmail.com>"]
 description = "Deepz — Deep dark theme for Zed"
-repository = "https://github.com/fajriyan/themez-theme"
-
-themes = ["themes/themez.json"]
+repository = "https://github.com/fajriyan/deepz-theme"
+themes = ["themes/deepz.json"]
