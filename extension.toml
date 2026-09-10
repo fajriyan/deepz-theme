@@ -1,8 +1,12 @@
 id = "deepz-theme"
 name = "Deepz"
-version = "0.0.1"
+version = "0.0.3"
 schema_version = 1
 authors = ["fajriyan <fajriyan20@gmail.com>"]
-description = "Deepz — Deep dark theme for Zed"
+description = "Deepz — Deep themes for Zed. Sharks not included."
 repository = "https://github.com/fajriyan/deepz-theme"
-themes = ["themes/deepz.json"]
+themes = [
+    "themes/deepz.json",
+    "themes/deepz-twilight.json",
+    "themes/deepz-void.json",
+]
