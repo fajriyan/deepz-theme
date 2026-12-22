@@ -41,6 +41,17 @@
     --line-no: #3c4254; --active-line: #15171d; --hover: #1b1e26; --selected: #1b1e26;
     --scroll: #3d4353aa;
   }
+  [data-theme="cream"] {
+    --bg: #f6f1e6; --elevated: #eee7d9; --surface: #f6f1e6;
+    --border: #ded5c4; --border-soft: #b8ad97;
+    --text: #2b2621; --text-muted: #6e655a; --comment: #757064;
+    --line-no: #8a8072; --active-line: #ece3d2; --hover: #e5ddcd; --selected: #e5ddcd;
+    --scroll: #c9bda880;
+    --accent: #1d6f94; --syn-num: #8f5c00; --syn-var: #a63c3c;
+    --syn-kw: #82429b; --syn-enum: #0e6e6e; --syn-fn: #1d6f94;
+    --syn-str: #4c7527; --syn-type: #836100;
+    --green: #4c7527; --yellow: #8f5c00; --red: #a63c3c;
+  }
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; }
   body {
@@ -167,6 +178,7 @@
     <button data-set="deepz" class="on">Deepz</button>
     <button data-set="twilight">Twilight</button>
     <button data-set="void">Void</button>
+    <button data-set="cream">Cream</button>
   </div>
 </header>
 
@@ -185,6 +197,7 @@
     <div class="item"><span class="dot" style="background:var(--syn-fn)"></span> deepz.json</div>
     <div class="item"><span class="dot" style="background:var(--syn-kw)"></span> deepz-twilight.json</div>
     <div class="item"><span class="dot" style="background:var(--text-muted)"></span> deepz-void.json</div>
+    <div class="item"><span class="dot" style="background:var(--syn-str)"></span> deepz-cream.json</div>
     <div class="item dim"><span class="dot" style="background:var(--border-soft)"></span> extension.toml</div>
     <div class="item dim"><span class="dot" style="background:var(--border-soft)"></span> README.md</div>
     <div class="item sel dim"><span class="dot" style="background:var(--accent)"></span> preview.html</div>
@@ -243,7 +256,7 @@
 </footer>
 
 <script>
-  const names = { deepz: "Deepz", twilight: "Deepz Twilight", void: "Deepz Void" };
+  const names = { deepz: "Deepz", twilight: "Deepz Twilight", void: "Deepz Void", cream: "Deepz Cream" };
   const buttons = document.querySelectorAll("[data-set]");
   buttons.forEach((b) => b.addEventListener("click", () => {
     document.body.dataset.theme = b.dataset.set;
