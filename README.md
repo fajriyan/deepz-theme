@@ -12,7 +12,8 @@
 
 ## Preview
 
-> Screenshots coming soon.
+![](/assets/image.png)
+[![Preview Deepz](https://img.shields.io/badge/Preview-Live%20Demo-1d6f94?style=for-the-badge)](https://fajriyan.github.io/deepz-theme/)
 
 ## Installation
 
